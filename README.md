@@ -1,0 +1,2 @@
+# Idiomas
+Scrip termux
